@@ -1,25 +1,12 @@
-// Comparison section, rendered from COMPARE in data.js.
+// Enhance the static comparison without replacing either table.
 import { COMPARE } from "./data.js";
 
 const ic = (n) => `<svg class="ic" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const num = (v, m) => v.toLocaleString("en-US", { minimumFractionDigits: m.digits, maximumFractionDigits: m.digits });
-const fmt = (v, m) => `~${num(v, m)}${m.unit}`;
 // Chart values carry only %; other units go in the chart title, so bar labels stay short.
 const pct = (m) => m.unit === "%";
 const short = (v, m) => `~${num(v, m)}${pct(m) ? "%" : ""}`;
 const chartTitle = (m) => `${m.label}${pct(m) ? "" : `, ${m.unit.trim()}`} <span>(lower is better)</span>`;
-const toolCell = (t) => t.highlight
-  ? `<span class="tool"><img src="assets/img/logo.webp" alt="" width="24" height="21">${t.name}</span>`
-  : `<span class="tool">${t.logo ? `<img class="tool__logo" src="${t.logo}" alt="" width="24" height="24">` : `<span class="tool__dot" aria-hidden="true">${t.name[0]}</span>`}<span class="long">${t.name}</span><span class="short">${t.short || t.name}</span></span>`;
-
-function perfTable(metric) {
-  return `<div class="panel"><div class="table-scroll"><table class="ctable">
-<caption>Lower is better. Select a column to chart it.</caption>
-<thead><tr><th scope="col">Tool</th>${COMPARE.metrics.map((m) => `<th scope="col"><button class="metric-btn" data-metric="${m.id}" aria-pressed="${m.id === metric}" aria-label="${m.label}" title="${m.tip}"><span class="long">${m.label}</span><span class="short">${m.short}</span>${ic("chevron")}</button></th>`).join("")}</tr></thead>
-<tbody>${COMPARE.tools.map((t) => `<tr${t.highlight ? ' class="is-us"' : ""}><th scope="row">${toolCell(t)}</th>${COMPARE.metrics.map((m) => `<td>${fmt(t.perf[m.id], m)}</td>`).join("")}</tr>`).join("")}</tbody>
-</table></div></div>`;
-}
-
 function chart(metric) {
   const m = COMPARE.metrics.find((x) => x.id === metric);
   const max = Math.max(...COMPARE.tools.map((t) => t.perf[metric]));
@@ -37,21 +24,22 @@ function niceStep(raw) {
   return [1, 2, 2.5, 5, 10].map((n) => n * p).find((n) => n >= raw);
 }
 
-function featTable() {
-  const cell = (v) => v === true ? `<span class="yes">${ic("check")}<span class="sr">Yes</span></span>`
-    : v === false ? `<span class="no">${ic("x")}<span class="sr">No</span></span>`
-    : `<span class="part">${v}</span>`;
-  return `<div class="panel"><div class="table-scroll"><table class="ctable ctable--features">
-<thead><tr><th scope="col">Feature</th>${COMPARE.tools.map((t) => `<th scope="col"${t.highlight ? ' class="is-us"' : ""}><span class="long">${t.name}</span><span class="short">${t.short || t.name}</span></th>`).join("")}</tr></thead>
-<tbody>${COMPARE.features.map((f) => `<tr><th scope="row">${f.label}</th>${COMPARE.tools.map((t) => `<td${t.highlight ? ' class="is-us"' : ""}>${cell(f.values[t.id])}</td>`).join("")}</tr>`).join("")}</tbody>
-</table></div></div>`;
-}
-
-export function initCompare(perfRoot, featRoot) {
+export function initCompare(perfRoot) {
   let metric = COMPARE.metrics[0].id;
-  const note = `<p class="compare__note">${ic("info")}<span>${COMPARE.note}</span></p>`;
-  perfRoot.innerHTML = `<div class="compare__panel">${perfTable(metric)}${chart(metric)}</div>${note}`;
-  featRoot.innerHTML = featTable();
+  const panel = perfRoot.querySelector(".compare__panel");
+  panel.insertAdjacentHTML("beforeend", chart(metric));
+  panel.querySelector("caption").append(" Select a column to chart it.");
+  for (const item of COMPARE.metrics) {
+    const label = panel.querySelector('[data-metric="' + item.id + '"]');
+    const button = document.createElement("button");
+    button.className = "metric-btn";
+    button.title = item.tip;
+    button.dataset.metric = item.id;
+    button.setAttribute("aria-pressed", item.id === metric);
+    button.setAttribute("aria-label", item.label);
+    button.innerHTML = label.innerHTML + ic("chevron");
+    label.replaceWith(button);
+  }
 
   perfRoot.addEventListener("click", (e) => {
     const b = e.target.closest("[data-metric]");

@@ -4,7 +4,7 @@ import { initCompare } from "./compare.js";
 document.documentElement.classList.add("js");
 
 initPreview(document.getElementById("preview"));
-initCompare(document.getElementById("perf-root"), document.getElementById("feat-root"));
+initCompare(document.getElementById("perf-root"));
 
 // Trim card frames: a frame of the sample clip tiled along the strip.
 const strip = document.querySelector(".trim-demo__strip");

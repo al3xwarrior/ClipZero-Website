@@ -1,0 +1,22 @@
+# ClipZero
+
+> Free, open-source gameplay clipping for Windows. F8 saves a recent replay and F7 saves a screenshot. Files stay local unless the user chooses to share or upload them.
+
+## Website
+
+- [ClipZero – Free, Lightweight Game Clipping Software for PC](https://clipzero.app/): Record your last 30 seconds of gameplay with ClipZero. A free, open-source Medal alternative for Windows with no ads, watermarks or account required.
+- [A Lightweight Medal Alternative for Windows | ClipZero](https://clipzero.app/medal-alternative/): Try ClipZero alongside Medal, record a test clip, and copy your local Medal videos into a game library on your PC. No account or subscription required.
+- [ClipZero vs Medal – Memory, CPU and Sharing on Windows](https://clipzero.app/compare/medal/): Compare ClipZero and Medal on the same Windows laptop. See memory and CPU measurements, local recording options and how each app shares clips.
+- [ClipZero vs Outplayed – Hotkeys or Automatic Highlights?](https://clipzero.app/compare/outplayed/): Compare Outplayed event highlights and full-match recording with ClipZero’s hotkey replay buffer, including measured CPU and memory use on Windows.
+- [How to Clip the Last 30 Seconds of Gameplay on PC | ClipZero](https://clipzero.app/guides/how-to-clip-games/): Set up game clipping on Windows, save your last 30 seconds with F8, record game and microphone audio, and find your saved MP4 files in ClipZero.
+- [Game Clipping Settings for a Low-End PC | ClipZero](https://clipzero.app/guides/low-end-pc/): Start at 720p and 30 FPS, estimate replay memory from bitrate and clip length, and test recording settings on a lower-end Windows PC.
+- [How to Compress Game Clips for Discord | ClipZero](https://clipzero.app/guides/discord/): Fit gameplay into a Discord upload limit with ClipZero. Trim the clip, pick a target size, and paste a smaller H.264 MP4 without changing your original.
+- [ClipZero FAQ – Windows, Recording, Audio and Privacy](https://clipzero.app/faq/): Find answers about ClipZero’s Windows requirements, recording hotkeys, audio tracks, local storage, clip transfers, updates and privacy.
+- [About ClipZero: who makes it, and why](https://clipzero.app/about.html): ClipZero is a free, open-source game clip recorder for Windows, MIT licensed to replace heavy clipping software.
+- [Privacy policy · ClipZero](https://clipzero.app/privacy.html): What ClipZero collects (a few anonymous usage statistics you can turn off) and what it never does.
+
+## Software
+
+- [Windows installer and portable ZIP](https://github.com/al3xwarrior/ClipZero/releases/latest)
+- [Source code and documentation](https://github.com/al3xwarrior/ClipZero)
+- [Issue tracker](https://github.com/al3xwarrior/ClipZero/issues)

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClipZero vs Medal – Memory, CPU and Sharing on Windows</title>
+  <meta name="description" content="Compare ClipZero and Medal on the same Windows laptop. See memory and CPU measurements, local recording options and how each app shares clips.">
+  <!-- metadata -->
+  <link rel="canonical" href="https://clipzero.app/compare/medal/">
+  <meta property="og:site_name" content="ClipZero">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://clipzero.app/compare/medal/">
+  <meta property="og:title" content="ClipZero vs Medal – Memory, CPU and Sharing on Windows">
+  <meta property="og:description" content="Compare ClipZero and Medal on the same Windows laptop. See memory and CPU measurements, local recording options and how each app shares clips.">
+  <meta property="og:image" content="https://clipzero.app/assets/social/compare-medal.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ClipZero vs Medal – Memory, CPU and Sharing on Windows">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ClipZero vs Medal – Memory, CPU and Sharing on Windows">
+  <meta name="twitter:description" content="Compare ClipZero and Medal on the same Windows laptop. See memory and CPU measurements, local recording options and how each app shares clips.">
+  <meta name="twitter:image" content="https://clipzero.app/assets/social/compare-medal.png">
+  <meta name="twitter:image:alt" content="ClipZero vs Medal – Memory, CPU and Sharing on Windows">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://clipzero.app/compare/medal/#page",
+      "url": "https://clipzero.app/compare/medal/",
+      "name": "ClipZero vs Medal – Memory, CPU and Sharing on Windows",
+      "description": "Compare ClipZero and Medal on the same Windows laptop. See memory and CPU measurements, local recording options and how each app shares clips.",
+      "inLanguage": "en",
+      "image": "https://clipzero.app/assets/social/compare-medal.png",
+      "isPartOf": {
+        "@id": "https://clipzero.app/#website"
+      },
+      "about": {
+        "@id": "https://clipzero.app/#app"
+      }
+    }
+  ]
+}
+  </script>
+  <!-- /metadata -->
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-github" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+<symbol id="i-download" viewBox="-100 -100 1224 1224"><path d="M556.5 766.7h-89v-766.7h89zM 512 829.7l-372.1-372.6l63-63l309.1 309.3l309.1-309.5l63 62.9zM 897.1 1024h-770.2v-215h89v126h592.1v-126h89z"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="ClipZero home">
+      <img src="/assets/img/logo.webp" width="34" height="29" alt="">
+      <span>ClipZero</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav__links">
+        <li><a href="/#features">Features</a></li>
+        <li><a href="/#compare">Compare</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/about.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__gh" href="https://github.com/al3xwarrior/ClipZero" aria-label="ClipZero on GitHub"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a>
+      <a class="btn btn--primary btn--sm" href="https://github.com/al3xwarrior/ClipZero/releases/latest"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article">
+  <header class="article-head">
+    <div class="crumb"><a href="/">ClipZero</a><span aria-hidden="true">/</span>Recorder comparison</div>
+    <h1 class="display">ClipZero vs <span class="underline">Medal</span></h1>
+    <p class="lead">Both apps let you save a moment after it happens. The bigger difference is what you do next. ClipZero centers on local files, while Medal also gives you a place to publish clips.</p>
+  </header>
+  <div class="article-body">
+    <nav class="contents" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol><li><a href="#performance">How much memory does each use?</a></li>
+        <li><a href="#sharing">Sending a clip to a friend</a></li>
+        <li><a href="#watermarks">What happens to the original?</a></li>
+        <li><a href="#choice">Which fits your routine?</a></li></ol>
+    </nav>
+    <div class="reading prose">
+      <section id="performance">
+        <h2>How much memory does each use?</h2>
+        <!-- benchmark -->
+        <div class="panel"><table class="ctable">
+        <caption>Approximate use while recording the same game on one Windows 11 laptop with an Intel Core Ultra 9 285H and Arc graphics.</caption>
+        <thead><tr><th scope="col">Recorder</th><th scope="col">RAM</th><th scope="col">CPU</th></tr></thead>
+        <tbody><tr class="is-us"><th scope="row"><span class="tool"><img src="/assets/img/logo.webp" alt="" width="24" height="21">ClipZero</span></th><td>250 MB</td><td>0.5%</td></tr>
+        <tr><th scope="row"><span class="tool"><img class="tool__logo" src="/assets/img/brands/medal.webp" alt="" width="24" height="24"><span class="long">Medal</span><span class="short">Medal</span></span></th><td>1,600 MB</td><td>2.2%</td></tr></tbody></table></div>
+        <p>In this test ClipZero used about 1,350 MB less memory than Medal. RAM covers all processes for each app and CPU is the share of the whole processor. Frame rates varied too much between runs to rank the apps by FPS. See the <a href="/#compare">four-recorder comparison</a>.</p>
+  <!-- /benchmark -->
+      </section>
+      <section id="sharing">
+        <h2>Sending a clip to a friend</h2>
+        <p>In ClipZero, open a clip, trim it and choose <a href="/guides/discord/">Compress &amp; Share</a> to paste a smaller copy into chat. The original stays in your library. You can also set up your own cloud storage if you prefer sending a link.</p>
+        <p>Medal lets you keep local clips or <a href="https://support.medal.tv/support/solutions/articles/48001170449-how-to-upload-clips-on-windows">upload them through its desktop app</a>. That’s useful when you want people to watch a clip on Medal without downloading the file from you.</p>
+      </section>
+      <section id="watermarks">
+        <h2>What happens to the original?</h2>
+        <p>ClipZero adds no watermark to a recording or its compressed copy. Medal distinguishes local files from downloads of uploaded clips. Its <a href="https://support.medal.tv/support/solutions/articles/48000959998/">watermark FAQ</a> explains when a watermark-free download requires Premium. Check that distinction before replacing a local original with a download.</p>
+      </section>
+      <section id="choice">
+        <h2>Which fits your routine?</h2>
+        <p>Choose ClipZero if you want a small local library, a hotkey and control over where you upload. Medal is a better fit if sharing through a hosted profile is central to your routine. To compare them on your own hardware, <a href="/medal-alternative/">try ClipZero alongside your existing Medal library</a>.</p>
+      </section>
+      <nav class="more-links" aria-label="Related pages"><a href="/faq/">ClipZero FAQ</a><a href="/#download">Download for Windows</a></nav>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="/" aria-label="ClipZero home">
+          <img src="/assets/img/logo.webp" width="34" height="29" alt="" loading="lazy">
+          <span>ClipZero</span>
+        </a>
+        <p>Free, open-source game clipping for Windows. MIT licensed.</p>
+      </div>
+      <nav class="footer__cols" aria-label="Footer">
+        <div>
+          <h2>Product</h2>
+          <ul>
+            <li><a href="/#features">Features</a></li>
+            <li><a href="/#compare">Compare</a></li>
+            <li><a href="https://github.com/al3xwarrior/ClipZero/releases/latest">Download</a></li>
+            <li><a href="https://github.com/al3xwarrior/ClipZero/releases">Release notes</a></li>
+            <li><a href="/medal-alternative/">Medal alternative</a></li>
+            <li><a href="/compare/medal/">ClipZero vs Medal</a></li>
+            <li><a href="/compare/outplayed/">ClipZero vs Outplayed</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Guides</h2>
+          <ul>
+            <li><a href="/guides/how-to-clip-games/">Clip gameplay</a></li>
+            <li><a href="/guides/low-end-pc/">Low-end PCs</a></li>
+            <li><a href="/guides/discord/">Share on Discord</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Docs</h2>
+          <ul>
+            <li><a href="https://github.com/al3xwarrior/ClipZero#readme">Documentation</a></li>
+            <li><a href="https://github.com/al3xwarrior/ClipZero/blob/master/docs/BUILDING.md">Build from source</a></li>
+            <li><a href="https://github.com/al3xwarrior/ClipZero/blob/master/DEVELOPMENT.md">Development notes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Community</h2>
+          <ul>
+            <li><a href="https://github.com/al3xwarrior/ClipZero">GitHub</a></li>
+            <li><a href="https://github.com/al3xwarrior/ClipZero/issues">Report an issue</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/privacy.html">Privacy</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__base">
+      <p>© 2026 al3xwarrior · MIT License · The ClipZero name and logo are not covered by the license.</p>
+      <p>Icons: Atlas Icons by Vectopus, MIT. Medal, Steam, Outplayed and game names are trademarks of their owners; ClipZero is not affiliated with them.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game Clipping Settings for a Low-End PC | ClipZero</title>
+  <meta name="description" content="Start at 720p and 30 FPS, estimate replay memory from bitrate and clip length, and test recording settings on a lower-end Windows PC.">
+  <!-- metadata -->
+  <link rel="canonical" href="https://clipzero.app/guides/low-end-pc/">
+  <meta property="og:site_name" content="ClipZero">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://clipzero.app/guides/low-end-pc/">
+  <meta property="og:title" content="Game Clipping Settings for a Low-End PC | ClipZero">
+  <meta property="og:description" content="Start at 720p and 30 FPS, estimate replay memory from bitrate and clip length, and test recording settings on a lower-end Windows PC.">
+  <meta property="og:image" content="https://clipzero.app/assets/social/guides-low-end-pc.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Game Clipping Settings for a Low-End PC | ClipZero">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Game Clipping Settings for a Low-End PC | ClipZero">
+  <meta name="twitter:description" content="Start at 720p and 30 FPS, estimate replay memory from bitrate and clip length, and test recording settings on a lower-end Windows PC.">
+  <meta name="twitter:image" content="https://clipzero.app/assets/social/guides-low-end-pc.png">
+  <meta name="twitter:image:alt" content="Game Clipping Settings for a Low-End PC | ClipZero">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://clipzero.app/guides/low-end-pc/#page",
+      "url": "https://clipzero.app/guides/low-end-pc/",
+      "name": "Game Clipping Settings for a Low-End PC | ClipZero",
+      "description": "Start at 720p and 30 FPS, estimate replay memory from bitrate and clip length, and test recording settings on a lower-end Windows PC.",
+      "inLanguage": "en",
+      "image": "https://clipzero.app/assets/social/guides-low-end-pc.png",
+      "isPartOf": {
+        "@id": "https://clipzero.app/#website"
+      },
+      "about": {
+        "@id": "https://clipzero.app/#app"
+      }
+    }
+  ]
+}
+  </script>
+  <!-- /metadata -->
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-github" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+<symbol id="i-download" viewBox="-100 -100 1224 1224"><path d="M556.5 766.7h-89v-766.7h89zM 512 829.7l-372.1-372.6l63-63l309.1 309.3l309.1-309.5l63 62.9zM 897.1 1024h-770.2v-215h89v126h592.1v-126h89z"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="ClipZero home">
+      <img src="/assets/img/logo.webp" width="34" height="29" alt="">
+      <span>ClipZero</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav__links">
+        <li><a href="/#features">Features</a></li>
+        <li><a href="/#compare">Compare</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/about.html">About</a></li>
+      </ul>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__gh" href="https://github.com/al3xwarrior/ClipZero" aria-label="ClipZero on GitHub"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a>
+      <a class="btn btn--primary btn--sm" href="https://github.com/al3xwarrior/ClipZero/releases/latest"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>Download</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap article">
+  <header class="article-head">
+    <div class="crumb"><a href="/">ClipZero</a><span aria-hidden="true">/</span>Windows guide</div>
+    <h1 class="display">Clipping on a <span class="underline">low-end PC</span></h1>
+    <p class="lead">Start with a short 720p recording. Check that your game still feels smooth and the saved clip looks clear, then increase one setting at a time.</p>
+  </header>
+  <div class="article-body">
+    <nav class="contents" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol><li><a href="#settings">A lighter starting point</a></li>
+        <li><a href="#memory">Estimate your replay memory</a></li>
+        <li><a href="#test">Run a repeatable test</a></li>
+        <li><a href="#adjust">Choose what to change next</a></li></ol>
+    </nav>
+    <div class="reading prose">
+      <section id="settings">
+        <h2>A lighter starting point</h2>
+        <p>Open <strong>Settings → Recording &amp; Audio</strong> before starting your game. Try these values for your first test. They’re a starting point for tuning, separate from the published benchmarks.</p>
+        <dl class="settings-list"><div><dt>Resolution</dt><dd>720p</dd></div><div><dt>Frame rate</dt><dd>30 FPS</dd></div><div><dt>Bitrate</dt><dd>6 Mbps</dd></div><div><dt>Clip length</dt><dd>30 seconds</dd></div><div><dt>Encoder</dt><dd>Automatic</dd></div><div><dt>Video format</dt><dd>H.264</dd></div></dl>
+        <p>ClipZero needs hardware video encoding. If recording cannot start, check that your GPU supports H.264 encoding and that its driver is installed. Lowering bitrate alone won’t add a missing encoder.</p>
+      </section>
+      <section id="memory">
+        <h2>Estimate your replay memory</h2>
+        <p>Multiply the video bitrate in megabits per second by the number of seconds, then divide by eight to estimate the video payload in megabytes.</p><p class="formula">6 Mbps × 30 seconds ÷ 8 ≈ <strong>22.5 MB</strong></p><p>At the default 20 Mbps, the same 30 seconds comes to about 75 MB. These estimates cover compressed video only. Audio, extra frames, GPU surfaces and the app itself also use memory.</p>
+      </section>
+      <section id="test">
+        <h2>Run a repeatable test</h2>
+        <ol><li>Play the same practice round once with recording paused and once with it running. Keep the same game settings and close other recorders.</li><li>Save a clip during fast movement. Check for uneven motion, blurry detail and audio drift.</li><li>Change one value, start a new recording session and repeat the same round.</li></ol>
+      </section>
+      <section id="adjust">
+        <h2>Choose what to change next</h2>
+        <p><strong>If the game stutters,</strong> leave frame rate at 30 FPS and check <strong>Settings → Sharing → Wait while gaming</strong> if automatic compression is on.</p><p><strong>If the clip looks blocky,</strong> try 10 Mbps before increasing resolution. If text still looks soft, try 900p.</p><p><strong>If memory is tight,</strong> shorten the replay to 15 seconds. If your only problem is an upload limit, <a href="/guides/discord/">compress the saved clip</a> and keep your preferred recording quality.</p>
+      </section>
+      <nav class="more-links" aria-label="Related pages"><a href="/faq/">ClipZero FAQ</a><a href="/#download">Download for Windows</a></nav>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="/" aria-label="ClipZero home">
+          <img src="/assets/img/logo.webp" width="34" height="29" alt="" loading="lazy">
+          <span>ClipZero</span>
+        </a>
+        <p>Free, open-source game clipping for Windows. MIT licensed.</p>
+      </div>
+      <nav class="footer__cols" aria-label="Footer">
+        <div>
+          <h2>Product</h2>
+          <ul>
+            <li><a href="/#features">Features</a></li>
+            <li><a href="/#compare">Compare</a></li>
+            <li><a href="https://github.com/al3xwarrior/ClipZero/releases/latest">Download</a></li>
+            <li><a href="https://github.com/al3xwarrior/ClipZero/releases">Release notes</a></li>
+            <li><a href="/medal-alternative/">Medal alternative</a></li>
+            <li><a href="/compare/medal/">ClipZero vs Medal</a></li>
+            <li><a href="/compare/outplayed/">ClipZero vs Outplayed</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Guides</h2>
+          <ul>
+            <li><a href="/guides/how-to-clip-games/">Clip gameplay</a></li>
+            <li><a href="/guides/low-end-pc/">Low-end PCs</a></li>
+            <li><a href="/guides/discord/">Share on Discord</a></li>
+            <li><a href="/faq/">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Docs</h2>
+          <ul>
+            <li><a href="https://github.com/al3xwarrior/ClipZero#readme">Documentation</a></li>
+            <li><a href="https://github.com/al3xwarrior/ClipZero/blob/master/docs/BUILDING.md">Build from source</a></li>
+            <li><a href="https://github.com/al3xwarrior/ClipZero/blob/master/DEVELOPMENT.md">Development notes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Community</h2>
+          <ul>
+            <li><a href="https://github.com/al3xwarrior/ClipZero">GitHub</a></li>
+            <li><a href="https://github.com/al3xwarrior/ClipZero/issues">Report an issue</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/privacy.html">Privacy</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__base">
+      <p>© 2026 al3xwarrior · MIT License · The ClipZero name and logo are not covered by the license.</p>
+      <p>Icons: Atlas Icons by Vectopus, MIT. Medal, Steam, Outplayed and game names are trademarks of their owners; ClipZero is not affiliated with them.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
