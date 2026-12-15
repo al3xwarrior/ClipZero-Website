@@ -82,7 +82,7 @@ ${pages.map(p => '  <url><loc>' + p.url + '</loc></url>').join('\n')}
 `);
 writeFileSync('llms.txt', `# ClipZero
 
-> Free, open-source gameplay clipping for Windows. F8 saves a recent replay and F7 saves a screenshot. Files stay local unless the user chooses to share or upload them.
+> Free, open-source gameplay clipping for Windows. F8 saves a recent replay and F7 saves a screenshot. An optional desktop mode records the whole screen instead of only games. Files stay local unless the user chooses to share or upload them.
 
 ## Website
 
