@@ -97,21 +97,21 @@
     <div class="reading prose">
       <section id="settings">
         <h2>A lighter starting point</h2>
-        <p>Open <strong>Settings → Recording &amp; Audio</strong> before starting your game. Try these values for your first test. They’re a starting point for tuning, separate from the published benchmarks.</p>
+        <p>Open <strong>Settings → Recording &amp; Audio</strong> before starting your game. Use these values for your first test. They aren’t the settings behind our published benchmarks, just a light place to start.</p>
         <dl class="settings-list"><div><dt>Resolution</dt><dd>720p</dd></div><div><dt>Frame rate</dt><dd>30 FPS</dd></div><div><dt>Bitrate</dt><dd>6 Mbps</dd></div><div><dt>Clip length</dt><dd>30 seconds</dd></div><div><dt>Encoder</dt><dd>Automatic</dd></div><div><dt>Video format</dt><dd>H.264</dd></div></dl>
-        <p>ClipZero needs hardware video encoding. If recording cannot start, check that your GPU supports H.264 encoding and that its driver is installed. Lowering bitrate alone won’t add a missing encoder.</p>
+        <p>ClipZero needs hardware video encoding. If recording won’t start, check that your GPU supports H.264 encoding and that its driver is installed. Lowering the bitrate won’t help if there’s no encoder.</p>
       </section>
       <section id="memory">
         <h2>Estimate your replay memory</h2>
-        <p>Multiply the video bitrate in megabits per second by the number of seconds, then divide by eight to estimate the video payload in megabytes.</p><p class="formula">6 Mbps × 30 seconds ÷ 8 ≈ <strong>22.5 MB</strong></p><p>At the default 20 Mbps, the same 30 seconds comes to about 75 MB. These estimates cover compressed video only. Audio, extra frames, GPU surfaces and the app itself also use memory.</p>
+        <p>To estimate the size of the video in megabytes, multiply the bitrate in Mbps by the clip length in seconds, then divide by eight.</p><p class="formula">6 Mbps × 30 seconds ÷ 8 ≈ <strong>22.5 MB</strong></p><p>At the default 20 Mbps, the same 30 seconds comes to about 75 MB. That’s only the compressed video. Audio, extra frames, GPU surfaces and the app itself use memory too.</p>
       </section>
       <section id="test">
         <h2>Run a repeatable test</h2>
-        <ol><li>Play the same practice round once with recording paused and once with it running. Keep the same game settings and close other recorders.</li><li>Save a clip during fast movement. Check for uneven motion, blurry detail and audio drift.</li><li>Change one value, start a new recording session and repeat the same round.</li></ol>
+        <ol><li>Play the same practice round once with recording paused and once with it running. Keep the game settings the same and close any other recorders.</li><li>Save a clip while you’re moving fast, then watch it for uneven motion, blurry detail and audio drifting out of sync.</li><li>Change one setting, start a new recording session and play the round again.</li></ol>
       </section>
       <section id="adjust">
         <h2>Choose what to change next</h2>
-        <p><strong>If the game stutters,</strong> leave frame rate at 30 FPS and check <strong>Settings → Sharing → Wait while gaming</strong> if automatic compression is on.</p><p><strong>If the clip looks blocky,</strong> try 10 Mbps before increasing resolution. If text still looks soft, try 900p.</p><p><strong>If memory is tight,</strong> shorten the replay to 15 seconds. If your only problem is an upload limit, <a href="/guides/discord/">compress the saved clip</a> and keep your preferred recording quality.</p>
+        <p><strong>If the game stutters,</strong> stay at 30 FPS. If you have automatic compression on, make sure <strong>Settings → Sharing → Wait while gaming</strong> is on too.</p><p><strong>If the clip looks blocky,</strong> try 10 Mbps before you raise the resolution. If text still looks soft after that, go up to 900p.</p><p><strong>If memory is tight,</strong> shorten the replay to 15 seconds. If you’re only trying to get under an upload limit, leave your recording quality alone and <a href="/guides/discord/">compress the saved clip</a> instead.</p>
       </section>
       <nav class="more-links" aria-label="Related pages"><a href="/faq/">ClipZero FAQ</a><a href="/#download">Download for Windows</a></nav>
     </div>
